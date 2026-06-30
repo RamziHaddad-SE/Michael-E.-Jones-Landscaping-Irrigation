@@ -547,7 +547,7 @@ ul { list-style: none; }
 .page-banner--about {
   background-image:
     linear-gradient(var(--overlay-dark), var(--overlay-darker)),
-    url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1920&q=80");
+    url("https://images.unsplash.com/photo-1530297333184-26b347aaa2a2?auto=format&fit=crop&w=1920&q=80");
 }
 
 .page-banner--services {
@@ -559,13 +559,13 @@ ul { list-style: none; }
 .page-banner--projects {
   background-image:
     linear-gradient(var(--overlay-dark), var(--overlay-darker)),
-    url("https://images.unsplash.com/photo-1564540586988-aa4e53c3d799?auto=format&fit=crop&w=1920&q=80");
+    url("https://images.unsplash.com/photo-1628340981113-fe1949fe5cc0?auto=format&fit=crop&w=1920&q=80");
 }
 
 .page-banner--contact {
   background-image:
     linear-gradient(var(--overlay-dark), var(--overlay-darker)),
-    url("https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?auto=format&fit=crop&w=1920&q=80");
+    url("https://images.unsplash.com/photo-1549448046-b89e7214060d?auto=format&fit=crop&w=1920&q=80");
 }
 
 .page-banner-inner {
@@ -1194,7 +1194,7 @@ ul { list-style: none; }
   position: relative;
   background:
     linear-gradient(rgba(33, 65, 42, 0.92), rgba(33, 65, 42, 0.92)),
-    url("https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1920&q=80") center/cover fixed no-repeat;
+    url("https://images.unsplash.com/photo-1628340981113-fe1949fe5cc0?auto=format&fit=crop&w=1920&q=80") center/cover fixed no-repeat;
   color: var(--white);
   text-align: center;
   padding-block: var(--space-2xl);
